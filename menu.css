@@ -1,0 +1,160 @@
+header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    height: 100px;
+}
+
+.logo {
+    height: 50px;
+
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item {
+    margin: 0 15;
+    font-size: 18px;  
+    font-weight: 600;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.item:hover {
+    color: #1b28db;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 25px;
+}
+
+label {
+    cursor: pointer;
+    display: none;
+}
+
+.btn {
+ padding: 10px 24px;
+ border-radius: 30px;
+ background-color: #1b28db;
+ color: #ffffff;
+ font-weight: 600;
+ cursor:pointer;
+
+}
+
+.btn:hover {
+    background-color: #1b28db;
+}
+
+@media(max-width:991px) {
+    .menu {
+        padding: 30px;
+        margin: 0;
+    }
+
+    label {
+        display: initial;
+    }
+
+    .menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #323332;
+        display: none;
+    }
+
+    .item {
+        margin: 0 0 20px 0;
+        width: 100%;
+    }
+
+    .btn {
+        width: 100px;
+        
+    }
+
+    #menu:checked ~ .menu {
+        display: initial;
+    }
+    
+}
+
+.switch {
+    background: #323332; 
+    border-radius: 25px; 
+    border: none; 
+    position: relative; 
+    cursor: pointer; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    width: 80px; 
+    height: 40px; 
+    outline: none; 
+    padding: 0 10px; 
+    box-sizing: border-box; 
+    margin-left: 20px; 
+    margin-right: 0px; 
+}
+
+.switch::before {
+    content: ""; 
+    background: #fff; 
+    border-radius: 50%; 
+    position: absolute; 
+    top: 2px; 
+    left: 2px; 
+    width: 36px; 
+    height: 36px; 
+    transition: transform 0.3s; 
+}
+
+.switch.active {
+    background: #1b28db; 
+}
+
+.switch.active::before {
+    transform: translateX(40px); 
+}
+
+.icon {
+    font-size: 24px; 
+    color: #fff; 
+    transition: opacity 0.3s; 
+}
+
+.switch .icon.sun {
+    opacity: 1; 
+}
+
+.switch .icon.moon {
+    opacity: 0; 
+}
+
+.switch.active .icon.sun {
+    opacity: 0; 
+}
+
+.switch.active .icon.moon {
+    opacity: 1; 
+}
+
+
+
+

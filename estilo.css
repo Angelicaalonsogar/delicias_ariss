@@ -1,0 +1,294 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; 
+    font-family: sans-serif;
+    background-color: #000000; 
+}
+
+.container {
+    width: 90%;
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 30px; 
+    max-width: 1100px;
+    justify-content: space-between; 
+    margin-top: 190px;
+}
+
+.card {
+    flex: 1 1 calc(25% - 30px); 
+    border-radius: 7px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0px 1px 10px rgba(0, 0, 0, 0.2);
+    cursor: default;
+    transition: all 400ms ease;
+    max-width: calc(25% - 30px); 
+}
+
+.card:hover {
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.4);
+    transform: translateY(-3%);
+}
+
+.card img {
+    width: 100%;
+    height: 190px; 
+}
+
+.card .contenido {
+    padding: 8px; 
+    text-align: center;
+}
+
+.card .contenido p {
+    line-height: 1.5;
+    color: #6a6a6a;
+    font-size: 0.9em; 
+}
+
+.card .contenido h3 {
+    font-weight: 400;
+    margin-bottom: 8px; 
+    font-size: 1em; 
+}
+
+.card .contenido a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 6px; 
+    margin-top: 8px;
+    color: #1b28db;
+    border: 1px solid #1b28db;
+    border-radius: 4px;
+    transition: all 400ms ease;
+    font-size: 0.9em; 
+}
+
+.card .contenido a:hover {
+    background: #1b28db;
+    color: #fff;
+}
+
+.menu {
+    position: absolute;
+    top: -200px; 
+    left: 150px; 
+    right: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.menu .submenu {
+    display: none; 
+    position: absolute;
+    top: 29px; 
+    left: 20%; 
+    z-index: 1000; 
+}
+
+
+.menu li:hover .submenu {
+    display: block;
+}
+
+
+.menu .submenu li {
+    background-color: #ffffff1a; 
+    margin: 4px 0; 
+    padding: 10px 20px; 
+    border-radius: 4px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5); 
+    transition: background-color 0.3s ease; 
+    width: 180px; 
+}
+
+
+.menu .submenu a {
+    color: white; 
+    text-decoration: none;
+    display: block;
+    border-radius: 4px; 
+    width: 100%; 
+    height: 100%; 
+    text-align: center; 
+}
+
+
+.menu .submenu a:hover {
+    background-color: #ffffff1a; 
+}
+
+
+.menu li {
+    position: relative; 
+}
+
+.navbar {
+    display: flex;
+}
+
+.menu-1 {
+    margin-right: 180px;
+}
+
+.menu-2 {
+    margin-left: 180px;
+    display: flex;
+    align-items: center;
+}
+
+.logo-1 {
+    width: 0;
+}
+
+.logo-2 {
+    width: 150px;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+}
+
+.social {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    border: 1px solid #0713fc;
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.social:hover {
+    background-color: #503df9;
+}
+
+.social img {
+    height: 75%; 
+    width: 75%;
+}
+
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+}
+
+.menu .navbar ul li a {
+    font-size: 14px;
+    padding: 20px;
+    color: #ffffff;
+    display: block;
+}
+
+.menu .navbar ul li a:hover {
+    color: #1b28db;
+}
+
+#menu {
+    display: none;
+}
+
+.menu-icono {
+    width: 25px;
+}
+
+.menu label {
+    cursor: pointer;
+    display: none;
+}
+
+.menu .navbar ul {
+    display: flex; 
+    justify-content: center; 
+}
+
+.menu .navbar ul li {
+    margin-right: 30px; 
+    white-space: nowrap;
+}
+
+.menu .navbar ul li:last-child {
+    margin-right: 0;
+}
+
+
+.switch {
+    background: #323332; 
+    border-radius: 25px; 
+    border: none; 
+    position: relative; 
+    cursor: pointer; 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    width: 80px; 
+    height: 40px; 
+    outline: none; 
+    padding: 0 10px; 
+    box-sizing: border-box; 
+    margin-left: 20px; 
+    margin-right: 0px; 
+}
+
+.switch::before {
+    content: ""; 
+    background: #fff; 
+    border-radius: 50%; 
+    position: absolute; 
+    top: 2px; 
+    left: 2px; 
+    width: 36px; 
+    height: 36px; 
+    transition: transform 0.3s; 
+}
+
+.switch.active {
+    background: #1b28db; 
+}
+
+.switch.active::before {
+    transform: translateX(40px); 
+}
+
+.icon {
+    font-size: 24px; 
+    color: #fff; 
+    transition: opacity 0.3s; 
+}
+
+.switch .icon.sun {
+    opacity: 1; 
+}
+
+.switch .icon.moon {
+    opacity: 0; 
+}
+
+.switch.active .icon.sun {
+    opacity: 0; 
+}
+
+.switch.active .icon.moon {
+    opacity: 1; 
+}
+
+
+
+
+
+
+
+

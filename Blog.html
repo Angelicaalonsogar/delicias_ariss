@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <link rel="stylesheet" href="Blog.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    <script src="script.js"></script>
+    <style>
+        /* Estilos adicionales para el formulario */
+        .upload-section {
+            background: #f9f9f9;
+            padding: 30px;
+            margin: 40px auto;
+            border-radius: 15px;
+            max-width: 600px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .upload-section h3 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #ff6b6b;
+            outline: none;
+        }
+
+        .btn-submit {
+            background: #ff6b6b;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            width: 100%;
+            transition: background 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: #e55a5a;
+        }
+
+        #uploadMessage {
+            margin-top: 15px;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .gallery-section {
+            margin: 40px auto;
+            max-width: 1200px;
+            padding: 0 20px;
+        }
+
+        .gallery-section h3 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+            font-size: 24px;
+        }
+
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .photo-item {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+            background: white;
+            transition: transform 0.3s;
+        }
+
+        .photo-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .photo-info {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .winner-badge {
+            background: gold;
+            color: black;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-size: 12px;
+            display: inline-block;
+            margin-top: 5px;
+        }
+
+        .rules-section {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 600px;
+        }
+
+        .rules-section h4 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+
+        .rules-section ul {
+            color: #856404;
+            padding-left: 20px;
+        }
+
+        .rules-section li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="Heder">
+        <div id="sfc6btyncm8y8n94n619fwcz4yraguppmzm"></div>
+        <script type="text/javascript"
+            src="https://counter8.optistats.ovh/private/counter.js?c=6btyncm8y8n94n619fwcz4yraguppmzm&down=async"
+            async></script>
+        <br><a href="https://www.contadorvisitasgratis.com"></a><noscript><a
+                href="https://www.contadorvisitasgratis.com" title=""><img
+                    src="https://counter8.optistats.ovh/private/contadorvisitasgratis.php?c=6btyncm8y8n94n619fwcz4yraguppmzm"
+                    border="0" title="" alt=""></a></noscript>
+
+        <h1 class="animated-heading"></h1>
+
+        <h1 class="animated-heading">Delicias Ariss</h1>
+
+        <img src="imagenes/logo-removebg-preview.png" class="logo" alt="">
+        <input type="checkbox" id="menu" />
+        <label for="menu">
+            <img src="imagenes/menu.png" class="menu-icono">
+        </label>
+
+        <ul class="menu">
+            <li><a href="index.php" class="item">INICIO</a></li>
+            <li>
+                <a href="servicios.php" class="item">MENÚ</a>
+            </li>
+            <li><a href="blog.html" class="item">BLOG</a></li>
+            <li class="usuario-item">
+                <a href="contacto.php" class="item">CONTACTO</a>
+                <a href="seccion.html">
+                    <img src="imagenes/mono.jpg" alt="Usuario" width="40" height="40">
+                </a>
+            </li>
+            <li><a href="index.html#horario" class="btn">Horario</a></li>
+            <button class="switch" id="switch">
+                <span class="fas fa-sun"></span>
+                <span class="fas fa-moon"></span>
+            </button>
+        </ul>
+    </header>
+
+    <section class="parallax">
+        <h1 class="animate-title">PUBLICIDAD</h1>
+    </section>
+
+    <!-- Sección del Concurso de Fotos -->
+    <div class="upload-section">
+        <h3>📸 Participa en nuestro Concurso</h3>
+        
+        <div class="rules-section">
+            <h4>📋 Reglas del Concurso:</h4>
+            <ul>
+                <li>Tómate una foto en nuestro local</li>
+                <li>Súbela a tus redes y etiquétanos</li>
+                <li>Si tu foto supera 1000 me gusta</li>
+                <li>(Solo aplica para las primeras 3 personas)</li>
+                <li>🚚 ¡Gana un envío gratis!</li>
+            </ul>
+        </div>
+
+        <form id="uploadForm" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="foto">Selecciona tu foto:</label>
+                <input type="file" id="foto" name="foto" accept="image/*" required>
+            </div>
+            <div class="form-group">
+                <label for="descripcion">Descripción (opcional):</label>
+                <textarea id="descripcion" name="descripcion" placeholder="Cuéntanos sobre tu experiencia en Delicias Ariss..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Subir Foto al Concurso</button>
+        </form>
+        <div id="uploadMessage"></div>
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <figure>
+                <img src="imagenes/foto.png" alt="Imagen 1">
+            </figure>
+            <div class="contenido">
+                <p>📸 Tómate una foto en nuestro local <br>
+                    Súbela a tus redes y etiquétanos <br>
+                    💥 Si tu foto supera 1000 me gusta <br>
+                    (Solo aplica para las primeras 3 personas) <br>
+                    🚚 ¡Gana un envío gratis!
+                </p>
+                <a href="servicios.html">Comprar</a>
+            </div>
+        </div>
+        <div class="card">
+            <figure>
+                <img src="imagenes/terminos.png" alt="Imagen 2">
+            </figure>
+            <div class="contenido">
+                <h3>4 tips para elegir una vitrina refrigerada</h3>
+                <p>Con estos tips elegira mejor</p>
+                <a href="Bseccion.html">LEER MÁS</a>
+            </div>
+        </div>
+        <div class="card">
+            <figure>
+                <img src="imagenes/imagen3.png" alt="Imagen 3">
+            </figure>
+            <div class="contenido">
+                <h3>5 increibles veneficios de minisplit</h3>
+                <p>increible</p>
+                <a href="servicios.html">Comprar</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Galería de Fotos Participantes -->
+    <div class="gallery-section">
+        <h3>Fotos de Nuestros Clientes</h3>
+        <div id="photoGallery" class="photo-gallery">
+            <!-- Las fotos se cargarán aquí dinámicamente -->
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="links">
+            <ul>
+                <li><a href="#">Delicias Ariss S.A. © 2025 <br> Versión 1.16.131</a></li>
+                <li><a href="imagenes/Aviso.pdf">Aviso de Privacidad</a></li>
+                <li><a href="Bseccion.html">Términos y Condiciones</a></li>
+            </ul>
+        </div>
+        <div class="txt">
+            <div class="socials">
+                <a href="http://wa.me/4444908644" class="social" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://www.facebook.com/Reymsaa/" class="social" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="boton.js"></script>
+
+    <!-- Script para el manejo de fotos -->
+    <script>
+        // JavaScript para manejar la subida de fotos
+        document.getElementById('uploadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = this.querySelector('.btn-submit');
+            const originalText = submitBtn.textContent;
+            submitBtn.textContent = 'Subiendo...';
+            submitBtn.disabled = true;
+            
+            const formData = new FormData(this);
+            
+            fetch('upload_photo.php', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => response.text())
+            .then(result => {
+                const messageDiv = document.getElementById('uploadMessage');
+                if (result === 'success') {
+                    messageDiv.innerHTML = '<p style="color: green; font-weight: bold;">¡Foto subida exitosamente! No olvides compartirla en tus redes sociales y etiquetarnos.</p>';
+                    document.getElementById('uploadForm').reset();
+                    loadPhotos(); // Recargar galería
+                } else {
+                    messageDiv.innerHTML = '<p style="color: red;">Error: ' + result + '</p>';
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                document.getElementById('uploadMessage').innerHTML = '<p style="color: red;">Error al subir la foto. Intenta nuevamente.</p>';
+            })
+            .finally(() => {
+                submitBtn.textContent = originalText;
+                submitBtn.disabled = false;
+            });
+        });
+
+        // Función para cargar las fotos
+function loadPhotos() {
+    fetch('get_photos.php')
+    .then(response => {
+        if (!response.ok) {
+            throw new Error('Error en la respuesta del servidor');
+        }
+        return response.json();
+    })
+    .then(photos => {
+        const gallery = document.getElementById('photoGallery');
+        
+        if (!photos || photos.length === 0) {
+            gallery.innerHTML = '<p style="text-align: center; color: #666; grid-column: 1 / -1; padding: 40px;">Sé el primero en subir una foto y participar en el concurso. 📸</p>';
+            return;
+        }
+        
+        gallery.innerHTML = '';
+        
+        photos.forEach(photo => {
+            const photoDiv = document.createElement('div');
+            photoDiv.className = 'photo-item';
+            photoDiv.innerHTML = `
+                <img src="${photo.foto_url}" alt="Foto de ${photo.usuario_nombre || 'cliente'}" onerror="this.src='imagenes/placeholder.jpg'">
+                <div class="photo-info">
+                    <p><strong>Likes:</strong> ${photo.likes}</p>
+                    ${photo.ganador ? '<span class="winner-badge">🏆 ¡GANADOR!</span>' : ''}
+                    ${photo.descripcion ? `<p><em>"${photo.descripcion}"</em></p>` : ''}
+                </div>
+            `;
+            gallery.appendChild(photoDiv);
+        });
+    })
+    .catch(error => {
+        console.error('Error cargando fotos:', error);
+        const gallery = document.getElementById('photoGallery');
+        gallery.innerHTML = '<p style="text-align: center; color: #666; grid-column: 1 / -1; padding: 40px;">Pronto verás las fotos de nuestros clientes aquí. 🎉</p>';
+    });
+}
+
+        // Cargar fotos al iniciar la página
+        document.addEventListener('DOMContentLoaded', function() {
+            loadPhotos();
+        });
+    </script>
+
+    <script>
+        window.addEventListener('mouseover', initLandbot, { once: true });
+        window.addEventListener('touchstart', initLandbot, { once: true });
+
+        var myLandbot;
+
+        function initLandbot() {
+            if (!myLandbot) {
+                var s = document.createElement('script');
+                s.type = "module";
+                s.async = true;
+
+                s.addEventListener('load', function() {
+                    var myLandbot = new Landbot.Livechat({
+                        configUrl: 'https://storage.googleapis.com/landbot.online/v3/H-3165113-4UFHMK2UDLZ73JCK/index.json',
+                    });
+                });
+
+                s.src = 'https://cdn.landbot.io/landbot-3/landbot-3.0.0.mjs';
+
+                var x = document.getElementsByTagName('script')[0];
+                x.parentNode.insertBefore(s, x);
+            }
+        }
+    </script>
+
+</body>
+
+</html>

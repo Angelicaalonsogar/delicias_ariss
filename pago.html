@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Envío y Pago</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <div class="contenedor">
+    <!-- Dirección de envío -->
+    <section class="seccion">
+      <h2>Dirección de Envío</h2>
+      <div id="direccionVista">
+        <p><strong id="nombre">Angelica Alonso</strong> | <span id="telefono">4446413127</span></p>
+        <p id="calle">C. La virgen 219 potrero de adentro Casa naranja puerta negra.</p>
+        <p id="ciudad">Potrero de Adentro Soledad de Graciano Sánchez, San Luis Potosí, México 78433</p>
+        <button id="editarBtn" class="btn">Editar dirección</button>
+      </div>
+
+      <div id="direccionEditar" class="oculto">
+        <label>Nombre:</label>
+        <input type="text" id="editNombre">
+        <label>Teléfono:</label>
+        <input type="text" id="editTelefono">
+        <label>Calle y número:</label>
+        <input type="text" id="editCalle">
+        <label>Ciudad y estado:</label>
+        <input type="text" id="editCiudad">
+        <button id="guardarBtn" class="btn">Guardar</button>
+        <button id="cancelarBtn" class="btn-cancelar">Cancelar</button>
+      </div>
+    </section>
+
+    <!-- Envío -->
+    <section class="seccion">
+      <h2>Envío Nacional</h2>
+      <div class="producto">
+        <img src="imagenes/hawaiana.png" alt="Producto">
+        <div class="info">
+          <p>🎉 Aprovecha y llévatela ahora mismo</p>
+          <p><span class="precio">$MXN150.</span> <del>$MXN195.00</del></p>
+          <label>Cantidad:
+            <input type="number" value="1" min="1">
+          </label>
+        </div>
+      </div>
+
+      <div class="envio-opcion">
+        <h3>Seleccione tipo de envío</h3>
+        <label><input type="radio" name="envio" checked> Entrega en 3 días — $MXN180.00</label>
+        <label><input type="checkbox" checked> Garantía del envío — $MXN19.00</label>
+      </div>
+    </section>
+
+    <!-- Forma de pago -->
+    <section class="seccion">
+      <h2>Forma de Pago</h2>
+      <form id="formPago">
+        <label>
+          <input type="radio" name="pago" id="tarjetaRadio"> Tarjeta de crédito / débito
+        </label><br>
+        <label>
+          <input type="radio" name="pago" id="mercadoPagoRadio"> Mercado Pago
+        </label><br>
+
+        <!-- Formulario para Tarjeta -->
+        <div id="formTarjeta" class="oculto">
+          <label for="numeroTarjeta">Número de tarjeta:</label>
+          <input type="text" id="numeroTarjeta" placeholder="#### #### #### ####" required><br>
+
+          <label for="fechaVencimiento">Fecha de vencimiento:</label>
+          <input type="month" id="fechaVencimiento" required><br>
+
+          <label for="cvv">CVV:</label>
+          <input type="text" id="cvv" placeholder="###" required><br>
+        </div>
+      </form>
+    </section>
+
+    <button class="btn-pagar">Confirmar Pedido</button>
+  </div>
+
+  <script src="estilos.js"></script>
+</body>
+</html>
+

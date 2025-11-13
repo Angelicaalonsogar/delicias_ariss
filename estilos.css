@@ -1,0 +1,120 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 20px;
+}
+
+.contenedor {
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.seccion {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+.seccion h2 {
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background-color: #e03f30;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #701e03;
+}
+
+.btn-cancelar {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.oculto {
+  display: none;
+}
+
+.producto {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.producto img {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+}
+
+.info {
+  flex: 1;
+}
+
+.precio {
+  color: #e60023;
+  font-weight: bold;
+}
+
+.envio-opcion {
+  margin-top: 10px;
+}
+
+.envio-opcion label {
+  display: block;
+  margin: 6px 0;
+}
+
+form label {
+  display: block;
+  margin: 6px 0;
+}
+
+.nota {
+  color: #555;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.btn-pagar {
+  display: block;
+  width: 100%;
+  background-color: #7d0606;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-pagar:hover {
+  background-color: #800c08;
+}
+
+input[type="text"], input[type="number"] {
+  width: 1
+}
+
+
+/* Ocultar el formulario de tarjeta por defecto */
+#formTarjeta {
+  display: none;
+}

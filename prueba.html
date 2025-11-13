@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba Carrito</title>
+    <style>
+        .product { 
+            border: 1px solid #ccc; 
+            padding: 10px; 
+            margin: 10px; 
+            display: inline-block; 
+            text-align: center;
+        }
+        .product img { 
+            width: 150px; 
+            height: 150px; 
+            object-fit: cover; 
+        }
+        #cart-items div { margin: 5px 0; }
+    </style>
+</head>
+<body>
+
+    <h1>Carrito de Compras</h1>
+
+    <div id="product-list"></div>
+
+    <h2>Tu carrito</h2>
+    <div id="cart-items">
+        <p>Tu carrito está vacío.</p>
+    </div>
+
+    <p>Total: $<span id="cart-total">0</span></p>
+    <button id="checkout">Procesar compra</button>
+
+    <!-- Aquí carga tu JS -->
+    <script src="script.js"></script>
+</body>
+</html>
